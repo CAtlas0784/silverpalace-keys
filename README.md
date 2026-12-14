@@ -8,7 +8,7 @@ To use these AES keys in [FModel](https://fmodel.app/), configure the **AES Endp
 - **CN Keys Endpoint:** https://formagGinoo.github.io/silverpalace-keys/cn/keys.json
 - **Expression:** `$['mainKey', 'dynamicKeys']`
 
-1. Make sure **UE Versions** is set to `GAME_SilverPalace` (for now).
+1. Make sure **UE Versions** is set to `GAME_SilverPalace`.
 2. Go to **Settings → General → Endpoint Configuration → AES**.
 3. Input values from above.
 4. Click **Test**, then **OK**.
